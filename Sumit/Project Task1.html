@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEJIWOO</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #000;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li {
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      padding: 40px 20px;
+      background: #f8f8f8;
+    }
+
+    .hero img {
+      height: 300px;
+      object-fit: contain;
+    }
+
+    .hero-text {
+      text-align: center;
+    }
+
+    .hero-text h1 {
+      font-size: 28px;
+      margin: 10px 0;
+    }
+
+    .hero-text p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Section Titles */
+    h2 {
+      text-align: center;
+      margin: 50px 0 20px 0;
+      font-size: 26px;
+    }
+
+    /* Season Collections */
+    .collections {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+
+    .collection-card {
+      text-align: center;
+    }
+
+    .collection-card img {
+      width: 250px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .btn {
+      margin-top: 10px;
+      padding: 6px 14px;
+      background: #eaeaea;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+    }
+
+    /* Best Seller */
+    .best-seller {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+
+    .product-card {
+      text-align: center;
+      max-width: 250px;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .product-card p {
+      margin: 8px 0;
+    }
+
+    .price {
+      font-weight: bold;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <ul>
+      <li>Home</li>
+      <li>Product</li>
+      <li>Categories</li>
+      <li>Sale</li>
+    </ul>
+    <div>MEJIWOO</div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <img src="images/image A.png" alt="mode1">
+    <img src="images/image B.png" alt="mode2">
+    <div class="hero-text">
+      <h1>MEJIWOO</h1>
+      <p>Make your everyday look prettier<br>with MEJIWOO Korean Made</p>
+    </div>
+    <img src="images/image C.png" alt="mode3">
+    <img src="images/image D.png" alt="mode4">
+  </div>
+
+  <!-- Season Collections -->
+  <h2>Season Collections</h2>
+  <div class="collections">
+    <div class="collection-card">
+      <img src="images/Spring.png" alt="Spring">
+      <p>SPRING</p>
+      <button class="btn">MORE</button>
+    </div>
+    <div class="collection-card">
+      <img src="images/Summer.png" alt="Summer">
+      <p>SUMMER</p>
+      <button class="btn">MORE</button>
+    </div>
+    <div class="collection-card">
+      <img src="images/winter.png" alt="Winter">
+      <p>WINTER</p>
+      <button class="btn">MORE</button>
+    </div>
+  </div>
+
+  <!-- Best Seller -->
+  <h2>Our Best Seller</h2>
+  <div class="best-seller">
+    <div class="product-card">
+      <img src="images/product_01.png" alt="Blouse">
+      <p>Euphoria Crop Blouse</p>
+      <p class="price">Rp. 120.000</p>
+    </div>
+    <div class="product-card">
+      <img src="images/product_02.png" alt="Dress">
+      <p>Venus Halter Dress</p>
+      <p class="price">Rp. 180.000</p>
+    </div>
+    <div class="product-card">
+      <img src="images/Summer.png" alt="Snap Blouse">
+      <p>Snap Pure Blouse</p>
+      <p class="price">Rp. 120.000</p>
+    </div>
+  </div>
+
+</body>
+</html>
